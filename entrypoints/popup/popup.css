@@ -1,0 +1,32 @@
+body { background: var(--meadow); width: 360px; }
+.popup { padding: 18px; display: flex; flex-direction: column; gap: 12px; min-height: 200px; }
+.p-top { display: flex; justify-content: space-between; align-items: center; }
+.icon-btn { width: 40px; height: 40px; border: 0; border-radius: 20px; background: transparent; display: flex; align-items: center; justify-content: center; }
+.icon-btn:hover { background: rgba(22, 53, 31, 0.08); }
+
+.now { background: var(--ink); color: var(--meadow); border-radius: 24px; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+.now-label { font-size: 13px; color: var(--leaf-soft); }
+.now-row { display: flex; gap: 16px; align-items: center; }
+.ring { position: relative; width: 92px; height: 92px; flex: none; }
+.ring-text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ring-big { font-size: 21px; font-weight: 700; line-height: 1; }
+.ring-small { font-size: 12px; color: var(--leaf-soft); }
+.now-goal { font-size: 17px; line-height: 1.3; font-weight: 600; }
+.now-actions { display: flex; gap: 8px; }
+.b-leaf, .b-ghost { flex: 1; min-height: 44px; border-radius: 22px; font-size: 15px; }
+.b-leaf { border: 0; background: var(--leaf); color: var(--ink); font-weight: 600; }
+.b-ghost { border: 1.5px solid var(--leaf-soft); background: transparent; color: var(--meadow); }
+.b-ghost:hover { background: rgba(255, 255, 255, 0.08); }
+
+.idle { background: #fff; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 4px; }
+.idle-title { font-size: 17px; font-weight: 700; }
+
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.stat { background: #fff; border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+.stat-num { font-size: 22px; font-weight: 700; }
+.stat-label { font-size: 12px; color: var(--muted); }
+
+.site-row { background: #fff; border-radius: 16px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.site-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.site-title { font-size: 14px; font-weight: 600; }
+.dash { min-height: 48px; border-radius: 24px; font-weight: 600; width: 100%; }
